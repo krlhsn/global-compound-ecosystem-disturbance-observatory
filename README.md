@@ -97,7 +97,6 @@ Primary evaluation uses mean and total log₁₀ likelihood. Brier score and cal
 | `PILOT_GATE.md` | Development/validation procedure and locked-test release requirements |
 | `analysis_freeze.template.json` | Hash-based protocol, data and code freeze schema |
 | `extraction_manifest.template.json` | Source retrieval, QA review and export-provenance schema |
-| `AI-NOTES.md` | AI-use disclosure and author decision record |
 | `CITATION.cff` | Software citation metadata |
 
 ## Running the project
